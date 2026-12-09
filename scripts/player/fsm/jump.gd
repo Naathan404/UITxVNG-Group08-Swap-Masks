@@ -24,7 +24,7 @@ func _update(_delta: float):
 			obj.velocity.y *= jump_cut_force
 	
 	# Trên không trung thì xử lý cho người chơi đi trái phải
-	var dir: float = Input.get_action_strength("right") - Input.get_action_strength("left")
+	var dir: float = obj.get_movement_axis()
 	obj.velocity.x = obj.movement_speed * dir
 	if abs(dir) > 0.1:
 		obj.change_direction(sign(dir))

@@ -13,7 +13,7 @@ func _update(_delta: float) -> void:
 #Control moving and changing state to run
 #Return true if moving
 func control_moving() -> bool:
-	var dir: float = Input.get_action_strength("right") - Input.get_action_strength("left")
+	var dir: float = obj.get_movement_axis()
 	var is_moving: bool = abs(dir) > 0.1
 	if is_moving:
 		dir = sign(dir)

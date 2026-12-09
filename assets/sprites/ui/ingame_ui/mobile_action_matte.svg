@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 48 24">
+  <!-- Equal 24x24 cells. Each glyph spans 20 units along its longest axis. -->
+  <path fill="#dcd9e5" d="M12 2l9 10h-5l-4-4-5 5H3z"/>
+  <path fill="#b9a5d3" d="m12 12 4 4-2 2-2-2-2 2-2-2z"/>
+  <path fill="#8c78a6" d="M5 20h13l1 2H4z"/>
+  <g transform="translate(24 0)">
+    <path fill="#d5dee2" d="M10 5h6l6 6-6 6h-6l6-6z"/>
+    <path fill="#8bc0c8" d="M3 8h7l2 2H2z"/>
+    <path fill="#77a6b2" d="M2 12h8l-2 2H2z"/>
+    <path fill="#536f7e" d="M4 17h4l-2 2H3z"/>
+  </g>
+</svg>

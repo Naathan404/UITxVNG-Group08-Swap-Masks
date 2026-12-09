@@ -392,11 +392,13 @@ next_scene_path = "res://scenes/levels/level_2.tscn"
 [node name="HintSign" parent="." unique_id=1309172374 instance=ExtResource("13_mw2ch")]
 position = Vector2(152, 5)
 hint_text = "Press [C] or [Space] to Jump!"
+touch_hint_text = "Tap the jump button on the lower right!"
 
 [node name="HintSign2" parent="." unique_id=819845749 instance=ExtResource("13_mw2ch")]
 position = Vector2(696, 3)
 hint_text = "Use [W/S] or [Up/Down] arrow key
 to change mask"
+touch_hint_text = "Tap a mask icon to change masks!"
 
 [node name="HintSign3" parent="." unique_id=1232159557 instance=ExtResource("13_mw2ch")]
 position = Vector2(1192, -31)
