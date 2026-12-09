@@ -14,7 +14,7 @@ func _update(_delta: float) -> void:
 	#Control dash
 	if control_dash(): return
 	#Control jump
-	control_jump()
+	if control_jump(): return
 	#Control moving
 	control_moving()
 	#If not on floor change to fall
