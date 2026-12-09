@@ -11,7 +11,7 @@ func _enter() -> void:
 func _update(_delta: float) -> void:
 	if control_dash(): return
 	if control_jump(): return
-	var dir: float = Input.get_action_strength("right") - Input.get_action_strength("left")
+	var dir: float = obj.get_movement_axis()
 	obj.velocity.x = obj.movement_speed * dir
 	if abs(dir) > 0.1:
 		obj.change_direction(sign(dir))

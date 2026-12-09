@@ -100,6 +100,9 @@ func turn_right() -> void:
 #func jump() -> void:
 	#velocity.y = -jump_force
 
+func get_movement_axis() -> float:
+	return Input.get_axis("left", "right")
+
 func stop_move() -> void:
 	velocity.x = 0
 	velocity.y = 0

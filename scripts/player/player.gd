@@ -232,3 +232,14 @@ func _complete_level() -> void:
 	if camera and camera.has_method("zoom_to"):
 		camera.zoom_to(Vector2(1.5, 1.5), 1.0)
 	is_level_completed = true
+
+func start_tutorial_dash() -> void:
+	if dash_unlocked and not is_dead and not is_level_completed:
+		fsm.change_state(fsm.states.dash)
+
+func get_movement_axis() -> float:
+	if game_ui and game_ui.touch_controls:
+		var touch_axis := game_ui.touch_controls.get_movement_axis()
+		if not is_zero_approx(touch_axis):
+			return touch_axis
+	return super.get_movement_axis()

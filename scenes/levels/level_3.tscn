@@ -276,7 +276,6 @@ offsets = PackedFloat32Array(0, 0.22370766, 1)
 colors = PackedColorArray(0.677051, 0, 0, 0, 1, 1, 1, 0.59000003, 1, 1, 1, 0)
 
 [node name="Level3" type="Node2D" unique_id=625217936]
-process_mode = 3
 script = ExtResource("1_ugcn1")
 left = -132
 bgm_name = "bgm_02"

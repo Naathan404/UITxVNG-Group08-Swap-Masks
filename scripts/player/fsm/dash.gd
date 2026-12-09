@@ -47,7 +47,7 @@ func _update(delta: float) -> void:
 	if update_timer(delta):
 		# Hết thời gian lướt
 		if obj.is_on_floor():
-			if abs(Input.get_axis("left", "right")) > 0.1:
+			if abs(obj.get_movement_axis()) > 0.1:
 				change_state(fsm.states.run)
 			else:
 				change_state(fsm.states.idle)
